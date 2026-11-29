@@ -11,6 +11,26 @@
 
     /* Nutzt die gemeinsamen Tokens aus style.css – nur seitenspezifisches Layout. */
 
+    /* ── Themen zum Nachhören ── */
+    .nh-themen {
+      width: min(1180px, calc(100% - 40px));
+      margin: 0 auto 30px;
+    }
+    .nh-themen-karte {
+      display: block;
+      background: var(--paper-warm);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 24px 30px;
+      text-decoration: none;
+      color: var(--ink);
+      transition: border-color 0.2s;
+    }
+    .nh-themen-karte:hover { border-color: var(--gold); }
+    .nh-themen-karte .eyebrow { margin: 0 0 6px; }
+    .nh-themen-titel { font-family: var(--font-display, inherit); font-size: 1.5rem; margin: 0 0 6px; }
+    .nh-themen-karte p:last-child { margin: 0; }
+
     /* ── Suche ── */
     .nh-search-wrap {
       width: min(1180px, calc(100% - 40px));
@@ -215,6 +235,14 @@
       <p class="eyebrow">Nachhören</p>
       <h1>Alle Episoden zum Nachhören.</h1>
       <p>Suche nach Sinnfunker, Episode oder Thema.</p>
+    </div>
+
+    <div class="nh-themen">
+      <a class="nh-themen-karte" href="thema-kraft-des-denkens.html">
+        <p class="eyebrow">Thema des Monats Oktober und November</p>
+        <p class="nh-themen-titel">Die Kraft des Denkens und seine Grenzen</p>
+        <p>Alle 10 Sendungen zum Thema an einem Ort nachhören →</p>
+      </a>
     </div>
 
     <div class="nh-search-wrap">
