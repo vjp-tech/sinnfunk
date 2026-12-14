@@ -382,23 +382,12 @@
       border-radius: var(--radius);
       overflow: hidden;
     }
-    .sf-faq-item summary {
-      list-style: none;
-      cursor: pointer;
-      padding: 22px 28px;
-      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    .sf-faq-titel {
+      margin: 0;
+      padding: 22px 28px 10px;
       font-family: var(--font-display); font-weight: 600;
-      font-size: 1.2rem; color: var(--ink);
+      font-size: 1.2rem; color: var(--gold-deep);
     }
-    .sf-faq-item summary::-webkit-details-marker { display: none; }
-    .sf-faq-item summary::after {
-      content: "+"; font-size: 1.7rem; line-height: 1;
-      color: var(--gold-deep); flex-shrink: 0;
-      font-family: var(--font-body);
-      transition: transform 0.2s ease;
-    }
-    .sf-faq-item[open] summary::after { transform: rotate(45deg); }
-    .sf-faq-item summary:focus-visible { outline: 2px solid var(--gold-deep); outline-offset: -2px; }
     .sf-faq-body {
       padding: 0 28px 26px;
       font-family: var(--font-body); font-size: 0.95rem;
@@ -408,7 +397,7 @@
     .sf-faq-body p:last-child { margin-bottom: 0; }
 
     @media (max-width: 600px) {
-      .sf-faq-item summary { padding: 18px 20px; font-size: 1.05rem; }
+      .sf-faq-titel { padding: 18px 20px 8px; font-size: 1.05rem; }
       .sf-faq-body { padding: 0 20px 22px; }
     }
   </style>
@@ -531,31 +520,31 @@
           </p>
       </div>
       <div class="sf-faq-list">
-        <details class="sf-faq-item">
-          <summary>Tiefe statt Polarisierung</summary>
+        <div class="sf-faq-item">
+          <h3 class="sf-faq-titel">Tiefe statt Polarisierung</h3>
           <div class="sf-faq-body">
             <p>Sinnfunk ist bewusst ein Ort abseits von Tagespolitik &amp; Aufregerthemen. Gleichzeitig ist Sinnfunk ein Ort für Tiefe.</p>
             <p>Eine kritische Betrachtung zum Beispiel bestimmter Bereiche der modernen Spiritualität ist vollkommen in Ordnung - aber sie muss begründet, sachlich und geerdet bleiben.</p>
           </div>
-        </details>
-        <details class="sf-faq-item">
-          <summary>Sprache</summary>
+        </div>
+        <div class="sf-faq-item">
+          <h3 class="sf-faq-titel">Sprache</h3>
           <div class="sf-faq-body">
             <p><b>Einschränkung gendergerechte Sprache.</b> Ein "Liebe Hörer und Hörerinnen" am Anfang ist vollkommen in Ordung, 
               aber um die Verständlichkeit zu wahren, bitte keine durchgängige Verwendung von Glottisschlag* - Pause im Wortinneren - oder Paarform.</p>
             <p><b>Dialekte:</b> Du musst nicht Hochdeutsch sprechen. Ich selbst spreche mit einem österreichischen Einschlag. 
               Oft ist die eigene Sprache sogar flüssiger, wenn im Dialekt gesprochen wird. Trotzdem sollte deine Aufnahme für Hörer im gesamten deutschsprachigen Raum verständlich sein.</p>
           </div>
-        </details>
-        <details class="sf-faq-item">
-          <summary>Keine Fremdwerbung</summary>
+        </div>
+        <div class="sf-faq-item">
+          <h3 class="sf-faq-titel">Keine Fremdwerbung</h3>
           <div class="sf-faq-body">
             <p>Du darfst dich selbst sowie deine eigenen Angebote vorstellen: Bücher, Seminare, Kurse, Beratungen oder Ähnliches. Preise für alle Produkte, Coachings und andere Begleitungen müssen auf der Website klar ausgewiesen sein.</p>
             <p><b>Keine Werbung für fremde Unternehmen, Produkte oder Dienstleistungen.</b> Die gesetzlichen Werbebeschränkungen - keine Werbung für Alkohol, Waffen, Pornografie und Ähnliches - gelten selbstverständlich.</p>
           </div>
-        </details>
-        <details class="sf-faq-item">
-          <summary>Musik</summary>
+        </div>
+        <div class="sf-faq-item">
+          <h3 class="sf-faq-titel">Musik</h3>
           <div class="sf-faq-body">
             <p><b>Keine Musik!</b> – außer einem kurzen Gong im Hintergrund oder einer kurzen Einspielung von nicht mehr als 15 Sekunden. 
               In den letzten Wochen durfte ich sehr viel über Musikrechte lernen. Kurz zusammengefasst: Ein Webradio gilt rechtlich als Radio. Es unterliegt in allen Bereichen, 
@@ -563,21 +552,21 @@
             <p>Gewöhnliche kommerzielle Lizenzen sind ungültig fürs Webradio.</p>
             <p>Lizenzfreie Musik – wie jene auf Pixabay – darf ebenfalls nicht verwendet werden.</p>
           </div>
-        </details>
-        <details class="sf-faq-item">
-          <summary>Rechtliches</summary>
+        </div>
+        <div class="sf-faq-item">
+          <h3 class="sf-faq-titel">Rechtliches</h3>
           <div class="sf-faq-body">
             <p>Veröffentliche <b>keine verleumderischen oder rufschädigenden Aussagen über Personen oder Organisationen.</b></p>
             <p>Bei medizinischen, psychologischen oder therapeutischen Themen <b>keine Heilsversprechen und keine unbelegten Behauptungen.</b></p>
             <p>Informationen zu <b>Nahrungsergänzungsmittel</b> sind bei Sinnfunk aufgrund der strengen Auflagen in diesem Bereich ebenfalls ausgeschlossen.</p>
           </div>
-        </details>
-        <details class="sf-faq-item">
-          <summary>Gut hörbare Qualität</summary>
+        </div>
+        <div class="sf-faq-item">
+          <h3 class="sf-faq-titel">Gut hörbare Qualität</h3>
           <div class="sf-faq-body">
             <p>Inhalte müssen gut hörbar sein: <b>nicht zu leise, keine störenden Hintergrundgeräusche</b> und eine <b>verständliche Aussprache</b>.</p>
           </div>
-        </details>
+        </div>
       </div>
     </section>
 
