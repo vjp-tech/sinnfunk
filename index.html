@@ -91,7 +91,7 @@
     .gw-video-inner iframe { border: 0 !important; position: absolute !important; top: 0 !important; left: 0 !important; height: 100% !important; width: 100% !important; }
     .gw-text { flex: 1; min-width: 240px; }
     @media (max-width: 700px) {
-      .gw-grid { flex-direction: column; align-items: center; text-align: center; }
+      .gw-grid { flex-direction: column; align-items: stretch; text-align: left; }
       .gw-video { flex: 0 0 auto; width: 100%; max-width: 340px; margin: 0 auto; }
     }
 
@@ -422,8 +422,7 @@
             <a class="arrow-link" href="#tm-start">Mehr zum Themenmonat →</a>
           </div>
         </div>
-
-      
+      </section>
 
       <!-- ── Gesprächsteilnehmer der Woche ── -->
       <div class="gespraech-woche" style="max-width: 900px; margin: 60px auto; padding: 0 24px;">
@@ -541,6 +540,8 @@
           .tm-player-steuerung { padding: 0 20px 20px; }
           .tm-player-liste { padding: 4px 14px 20px; }
           .tm-player-eintrag { padding: 10px 12px; gap: 12px; }
+          .tm-start { padding: 0 16px; }
+          .tm-start-kopf, .tm-start-beschreibung, .tm-start-mehr { text-align: left; }
         }
       </style>
       <section class="tm-start" id="tm-start" aria-label="Thema des Monats">

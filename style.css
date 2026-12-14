@@ -1267,7 +1267,8 @@ section {
   .programm { grid-template-columns: 1fr; }
   .prog-image { grid-row: auto; min-height: 220px; }
   .tw-card { flex: 0 0 240px; width: 240px; }
-  .tw-track { animation-duration: 28s; }
+  .tw-track { animation-duration: 60s; }
+  .tw-carousel { -webkit-mask-image: none; mask-image: none; }
   .cards, .steps, .program-strip { grid-template-columns: 1fr; }
   .hero-inner { padding: 64px 0; }
   h1 { font-size: clamp(2.6rem, 9vw, 3.6rem); }
@@ -1279,7 +1280,7 @@ section {
   /* Eigenes Hero-Bild fürs Smartphone */
   .hero-bg { background-image: url('/image/hero-mobil.webp'); }
   .tw-card { flex: 0 0 210px; width: 210px; }
-  .tw-track { animation-duration: 22s; }
+  .tw-track { animation-duration: 55s; }
   .people-grid { grid-template-columns: 1fr; }
   .prog-stream, .prog-list, .col-card { padding: 24px; }
   .impuls-inner { padding: 44px 0; }
